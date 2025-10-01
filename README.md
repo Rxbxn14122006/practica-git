@@ -21,3 +21,4 @@ Realiza el pull request (con un mensaje de commit significativo) y espera a que 
 [PPA](./files/PPA.md)
 [AMF](files/AMF.md)
 [LBG](files/LBG.md)
+[RGM](./files/RGM.md)
