@@ -20,5 +20,7 @@ Realiza el pull request (con un mensaje de commit significativo) y espera a que 
 [DJ](./files/DJ.md)
 [PPA](./files/PPA.md)
 [AMF](files/AMF.md)
+[ACOG](./files/ACOG.md)
 [LBG](files/LBG.md)
 [RGM](./files/RGM.md)
+[ACG](files/ACG.md)
